@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <ellipse cx="120" cy="140" rx="86" ry="9" fill="#6d4827" opacity=".14"/>
+  <!-- back half of the pita -->
+  <path d="M44 74c0-20 34-30 76-30s76 10 76 30z" fill="#e3b571"/>
+  <!-- lettuce -->
+  <path d="M46 74q8-12 16-2q8-12 16-2q8-12 16-2q8-12 16-2q8-12 16-2q8-12 16-2q8-12 16-2q8-12 16-2q8-12 16-2l2 10H46z" fill="#7cc35a"/>
+  <!-- tomato and cucumber -->
+  <ellipse cx="66" cy="66" rx="10" ry="6" fill="#e8483f"/>
+  <g>
+    <circle cx="176" cy="62" r="11" fill="#5c9e3c"/>
+    <circle cx="176" cy="62" r="8.5" fill="#d8efb4"/>
+    <circle cx="150" cy="58" r="10" fill="#5c9e3c"/>
+    <circle cx="150" cy="58" r="7.5" fill="#d8efb4"/>
+  </g>
+  <g fill="#a9cf7a">
+    <circle cx="173" cy="60" r="1.2"/>
+    <circle cx="179" cy="64" r="1.2"/>
+    <circle cx="148" cy="56" r="1.2"/>
+    <circle cx="152" cy="60" r="1.2"/>
+  </g>
+  <!-- falafel -->
+  <g>
+    <circle cx="92" cy="58" r="16" fill="#9a5a2a"/>
+    <circle cx="122" cy="52" r="17" fill="#8b4f24"/>
+    <circle cx="104" cy="70" r="14" fill="#a8652f"/>
+  </g>
+  <g fill="#5f9b3a">
+    <circle cx="86" cy="54" r="1.8"/>
+    <circle cx="96" cy="62" r="1.6"/>
+    <circle cx="118" cy="46" r="1.8"/>
+    <circle cx="128" cy="56" r="1.6"/>
+    <circle cx="102" cy="72" r="1.6"/>
+  </g>
+  <g fill="#c98a4a" opacity=".8">
+    <circle cx="88" cy="50" r="3"/>
+    <circle cx="116" cy="44" r="3"/>
+  </g>
+  <!-- tahini drizzle -->
+  <path d="M72 70c10-12 18 4 28-8s18 6 28-6 16 6 28-4 14 4 22-2" stroke="#f8ecd2" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- front of the pita pocket -->
+  <path d="M40 76h160c0 34-34 56-80 56S40 110 40 76z" fill="#f0c784"/>
+  <path d="M40 76h160" stroke="#d9a65a" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#d9a65a" opacity=".7">
+    <ellipse cx="80" cy="100" rx="6" ry="3"/>
+    <ellipse cx="128" cy="112" rx="7" ry="3.5"/>
+    <ellipse cx="160" cy="94" rx="5" ry="2.5"/>
+    <ellipse cx="102" cy="120" rx="4" ry="2"/>
+  </g>
+  <!-- paper wrap -->
+  <path d="M52 108c20 18 48 26 68 26s48-8 68-26l-6 24c-16 8-38 12-62 12s-46-4-62-12z" fill="#ffffff"/>
+  <path d="M70 126l8 12M120 132v12M170 126l-8 12" stroke="#4ecdc4" stroke-width="3" stroke-linecap="round"/>
+</svg>

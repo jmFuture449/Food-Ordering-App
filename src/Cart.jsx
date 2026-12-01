@@ -23,9 +23,19 @@ export default function Cart({ items, onPlaceOrder, onRemoveItem }) {
         <ul className="cart-items">
           {items.map((item) => (
             <li className="cart-item" key={item.cartItemId}>
-              <span className="cart-item-emoji" aria-hidden="true">
-                {item.emoji}
-              </span>
+              {item.image ? (
+                <img
+                  className="cart-item-image"
+                  src={item.image}
+                  alt=""
+                  width="48"
+                  height="32"
+                />
+              ) : (
+                <span className="cart-item-emoji" aria-hidden="true">
+                  {item.emoji}
+                </span>
+              )}
               <div className="cart-item-info">
                 <span>{item.name}</span>
                 <strong>{currency.format(item.price)}</strong>

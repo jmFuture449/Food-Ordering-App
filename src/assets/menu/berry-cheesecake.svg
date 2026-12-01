@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <ellipse cx="120" cy="140" rx="96" ry="10" fill="#6d3448" opacity=".14"/>
+  <!-- plate -->
+  <ellipse cx="120" cy="124" rx="100" ry="22" fill="#e8e1d6"/>
+  <ellipse cx="120" cy="120" rx="100" ry="21" fill="#ffffff"/>
+  <!-- slice: side face -->
+  <path d="M46 120V66l132-26v58z" fill="#fff4dc"/>
+  <!-- slice: front face -->
+  <path d="M178 40l24 20v58l-24-20z" fill="#f6e3bd"/>
+  <!-- crust -->
+  <path d="M46 120v-14l132-26v14z" fill="#c98a4a"/>
+  <path d="M178 80l24 20v18l-24-20z" fill="#b5773a"/>
+  <path d="M46 106l132-26" stroke="#e0a965" stroke-width="2"/>
+  <!-- berry swirl inside -->
+  <path d="M60 96c20-10 30 6 50-6s28 0 44-12 16-4 22-8" stroke="#c2477a" stroke-width="5" stroke-linecap="round" fill="none" opacity=".55"/>
+  <!-- top berry layer -->
+  <path d="M46 66l132-26 24 20-128 30z" fill="#d84a7a"/>
+  <path d="M46 66l132-26 24 20-128 30z" fill="none" stroke="#b9305f" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M46 66c14 8 6 18 10 26M90 82c4 6 0 14 4 20M150 70c2 6-2 10 2 16" stroke="#d84a7a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M70 70q30-10 70-14" stroke="#f07ca1" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/>
+  <!-- berries -->
+  <circle cx="120" cy="52" r="9" fill="#3b3f8f"/>
+  <circle cx="117" cy="49" r="2.5" fill="#7b80d0"/>
+  <circle cx="140" cy="56" r="8" fill="#3b3f8f"/>
+  <circle cx="137" cy="53" r="2.2" fill="#7b80d0"/>
+  <path d="M154 38c10-6 22 0 18 12s-14 14-20 6-6-14 2-18z" fill="#e8483f"/>
+  <g fill="#ffd96e">
+    <circle cx="160" cy="44" r="1.2"/>
+    <circle cx="166" cy="50" r="1.2"/>
+    <circle cx="158" cy="52" r="1.2"/>
+  </g>
+  <path d="M156 38l6-8 4 6 6-4" stroke="#4f9a3f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- mint -->
+  <path d="M98 56q6-12 18-8q-6 12-18 8z" fill="#4fae5a"/>
+</svg>

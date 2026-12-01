@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <defs>
+    <clipPath id="ramen-broth">
+      <ellipse cx="120" cy="72" rx="82" ry="24"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="120" cy="142" rx="84" ry="9" fill="#6d2f27" opacity=".14"/>
+  <!-- bowl body -->
+  <path d="M28 72h184c0 44-40 68-92 68S28 116 28 72z" fill="#e8483f"/>
+  <path d="M38 92h164" stroke="#ffffff" stroke-width="4" opacity=".7"/>
+  <path d="M46 104h148" stroke="#ffffff" stroke-width="2" opacity=".5"/>
+  <ellipse cx="120" cy="72" rx="92" ry="29" fill="#2b2b2b"/>
+  <ellipse cx="120" cy="72" rx="86" ry="26" fill="#f4f0ea"/>
+  <g clip-path="url(#ramen-broth)">
+    <!-- miso broth -->
+    <rect x="30" y="40" width="180" height="70" fill="#e39a4a"/>
+    <ellipse cx="96" cy="66" rx="50" ry="12" fill="#efb067" opacity=".7"/>
+    <!-- chili oil -->
+    <g fill="#c8331f" opacity=".75">
+      <circle cx="58" cy="78" r="3"/>
+      <circle cx="74" cy="88" r="2"/>
+      <circle cx="176" cy="84" r="2.5"/>
+      <circle cx="188" cy="70" r="2"/>
+    </g>
+    <!-- noodles -->
+    <path d="M60 64q10-8 20 0t20 0t20 0t20 0M56 74q10-8 20 0t20 0t20 0t20 0t20 0M66 84q10-8 20 0t20 0t20 0t20 0" stroke="#ffd978" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <!-- nori -->
+    <rect x="162" y="44" width="26" height="34" rx="2" fill="#26392f" transform="rotate(14 175 61)"/>
+    <!-- soft-boiled egg -->
+    <ellipse cx="96" cy="58" rx="18" ry="11" fill="#ffffff"/>
+    <ellipse cx="96" cy="58" rx="9" ry="6" fill="#ff9f1c"/>
+    <ellipse cx="94" cy="57" rx="4" ry="2.5" fill="#ffc35c"/>
+    <!-- corn -->
+    <g fill="#ffd23f" stroke="#e8b223" stroke-width="1">
+      <rect x="136" y="72" width="7" height="7" rx="2"/>
+      <rect x="144" y="70" width="7" height="7" rx="2"/>
+      <rect x="152" y="74" width="7" height="7" rx="2"/>
+      <rect x="140" y="80" width="7" height="7" rx="2"/>
+      <rect x="148" y="82" width="7" height="7" rx="2"/>
+      <rect x="156" y="82" width="7" height="7" rx="2"/>
+    </g>
+    <!-- scallions -->
+    <g fill="none" stroke="#4fae3c" stroke-width="2.5">
+      <circle cx="122" cy="56" r="4"/>
+      <circle cx="132" cy="62" r="4"/>
+      <circle cx="118" cy="88" r="4"/>
+      <circle cx="80" cy="80" r="4"/>
+      <circle cx="170" cy="90" r="4"/>
+    </g>
+  </g>
+  <!-- chopsticks -->
+  <path d="M150 20L214 72M162 14L220 66" stroke="#b9824f" stroke-width="6" stroke-linecap="round"/>
+</svg>

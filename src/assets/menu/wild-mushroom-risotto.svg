@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <ellipse cx="120" cy="140" rx="92" ry="10" fill="#6d4827" opacity=".14"/>
+  <!-- shallow bowl -->
+  <path d="M22 76h196c-4 36-44 60-98 60S26 112 22 76z" fill="#efe6d8"/>
+  <path d="M40 96c16 20 42 28 72 30" stroke="#ffffff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/>
+  <ellipse cx="120" cy="76" rx="98" ry="32" fill="#ffffff"/>
+  <ellipse cx="120" cy="76" rx="84" ry="26" fill="#f6ead0"/>
+  <!-- creamy rice -->
+  <ellipse cx="120" cy="76" rx="74" ry="21" fill="#f1dca6"/>
+  <g fill="#fff6dc">
+    <ellipse cx="70" cy="74" rx="4" ry="2" transform="rotate(20 70 74)"/>
+    <ellipse cx="84" cy="86" rx="4" ry="2" transform="rotate(-15 84 86)"/>
+    <ellipse cx="96" cy="64" rx="4" ry="2" transform="rotate(35 96 64)"/>
+    <ellipse cx="160" cy="88" rx="4" ry="2" transform="rotate(-30 160 88)"/>
+    <ellipse cx="178" cy="72" rx="4" ry="2" transform="rotate(10 178 72)"/>
+    <ellipse cx="146" cy="62" rx="4" ry="2" transform="rotate(-20 146 62)"/>
+    <ellipse cx="120" cy="92" rx="4" ry="2" transform="rotate(25 120 92)"/>
+    <ellipse cx="64" cy="82" rx="4" ry="2"/>
+    <ellipse cx="184" cy="82" rx="4" ry="2" transform="rotate(40 184 82)"/>
+  </g>
+  <!-- roasted mushroom slices -->
+  <g>
+    <path d="M90 74c0-14 28-14 28 0h-9v10h-10v-10z" fill="#8b5a36"/>
+    <path d="M99 74h10v10h-10z" fill="#e8cfa4"/>
+    <path d="M122 66c0-14 28-14 28 0h-9v10h-10v-10z" fill="#9c6a42"/>
+    <path d="M131 66h10v10h-10z" fill="#ecd6ae"/>
+    <path d="M144 84c0-12 24-12 24 0h-8v8h-8v-8z" fill="#7d4f2e"/>
+    <path d="M152 84h8v8h-8z" fill="#e8cfa4"/>
+    <path d="M66 70c0-12 24-12 24 0h-8v8h-8v-8z" fill="#9c6a42"/>
+    <path d="M74 70h8v8h-8z" fill="#ecd6ae"/>
+  </g>
+  <!-- parmesan shavings -->
+  <g fill="#fff8e1" stroke="#ead9a8" stroke-width="1">
+    <path d="M112 82l14-4 4 6-14 4z"/>
+    <path d="M128 88l12-2 2 6-12 2z"/>
+    <path d="M100 60l12-3 3 5-12 3z"/>
+  </g>
+  <!-- parsley -->
+  <g fill="#4f9a3f">
+    <circle cx="118" cy="62" r="3"/>
+    <circle cx="86" cy="90" r="2.6"/>
+    <circle cx="170" cy="76" r="2.8"/>
+    <circle cx="140" cy="94" r="2.4"/>
+    <circle cx="160" cy="62" r="2.4"/>
+    <circle cx="78" cy="64" r="2.4"/>
+  </g>
+</svg>

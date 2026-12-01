@@ -141,7 +141,7 @@ main {
 
 .hero {
   display: grid;
-  min-height: 610px;
+  min-height: calc(100vh - 150px);
   grid-template-columns: 1fr 0.9fr;
   align-items: center;
   gap: 50px;
@@ -353,9 +353,22 @@ h2 {
   background: linear-gradient(135deg, #f9e8dd, #f4dccc);
 }
 
+.food-art img {
+  width: 88%;
+  max-width: 240px;
+  height: 88%;
+  object-fit: contain;
+  filter: drop-shadow(0 7px 5px rgba(70, 46, 28, 0.13));
+  transition: transform 0.25s ease;
+}
+
 .food-art span {
   font-size: 4.7rem;
   filter: drop-shadow(0 7px 5px rgba(70, 46, 28, 0.13));
+}
+
+.food-card:hover .food-art img {
+  transform: scale(1.04) rotate(-1deg);
 }
 
 .food-card-content {
@@ -453,7 +466,17 @@ h2 {
 }
 
 .cart-item-emoji {
+  flex-shrink: 0;
+  width: 48px;
   font-size: 1.5rem;
+  text-align: center;
+}
+
+.cart-item-image {
+  flex-shrink: 0;
+  width: 48px;
+  height: 32px;
+  object-fit: contain;
 }
 
 .cart-item-info {
@@ -607,7 +630,6 @@ h2 {
 
 @media (max-width: 850px) {
   .hero {
-    min-height: 520px;
     gap: 15px;
   }
 
