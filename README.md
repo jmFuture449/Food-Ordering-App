@@ -1,123 +1,72 @@
+# Foodies — React Food Ordering App
 
-# 🍽️ Foodies – React Food Ordering App (Prototype)
+Foodies is a responsive food-ordering prototype built with React 18. Browse a
+sample menu, add and remove items from your cart, place a mock order, and submit
+a demo contact form. It is a client-side learning project: orders and contact
+messages are not sent to a server.
 
-Welcome to **Foodies**, a simple yet elegant food ordering application prototype built with **React.js**. This prototype simulates the core user experience of a modern food delivery platform — from browsing the menu and adding items to the cart, to placing an order and submitting a contact form.
+## Features
 
----
+- Persistent navigation between Home, Menu, and Contact screens
+- Welcome screen with a Start Ordering call to action
+- Static menu cards with item descriptions, prices, and add-to-cart actions
+- Live cart with individual item removal, a calculated total, and mock checkout
+- Order confirmation screen with a return-to-menu action
+- Contact form with required name, email, and message fields
+- Responsive layout and keyboard-visible focus styles
 
-## 🚀 Live Preview
+## Tech stack
 
-Coming soon…
+- React 18 with functional components and `useState`
+- Vite development server and production bundler
+- HTML5 and responsive CSS; no routing library or backend
 
----
-
-## 📦 Project Structure
-
-```
-├── public/
-│   └── index.html
-├── src/
-│   ├── App.js
-│   ├── Menu.js
-│   ├── Cart.js
-│   ├── FoodItem.js
-│   ├── Contact.js
-│   ├── styles.css
-│   └── index.js
-├── package.json
-└── README.md
-```
-
----
-
-## ✨ Features
-
-### 🌐 Navigation Bar
-- Persistent navbar with app logo and links: `Home`, `Menu`, and `Contact`
-- Screen-based navigation using React `useState` (no routing library)
-
-### 🏠 Home Screen
-- Welcome message and brand tagline
-- “Start Ordering” button to enter the menu
-
-### 📋 Menu Screen
-- Displays a static list of food items (mock data)
-- Each item shows: name, description, price, and "Add to Cart" button
-
-### 🛒 Cart Section
-- Real-time cart updates with added items
-- Ability to remove individual items
-- Displays total price and "Place Order" button
-
-### ✅ Order Confirmation Screen
-- Message confirming successful order
-- Option to return to the menu and continue browsing
-
-### 📞 Contact Page
-- Contact form with fields: Name, Email, and Message
-- Displays a thank-you message upon submission (mocked)
-
----
-
-## 🎨 Tech Stack & Tools
-
-- **React.js v18**
-- **HTML5 + CSS3**
-- Functional components with `useState`
-- No external routing or backend integration
-
----
-
-## 🎨 UI/UX Highlights
-
-- Clean, responsive layout using Flexbox
-- Aesthetic color palette:
-  - Primary: `#ff6b6b`
-  - Secondary: `#4ecdc4`
-  - Background: `#f7f7f7`
-- Smooth hover effects and consistent typography
-- Card-based layout for menu and form sections
-
----
-
-## 🛠️ Getting Started
+## Getting started
 
 ### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
 
-### Installation
+- Node.js 18 or newer
+- npm
+
+### Install and run
 
 ```bash
-git clone https://github.com/your-username/foodies-react-prototype.git
-cd foodies-react-prototype
+git clone https://github.com/Educative-Content/Food-Ordering-App.git
+cd Food-Ordering-App
 npm install
 npm start
 ```
 
-Then open your browser at: [http://localhost:3000](http://localhost:3000)
+Open [http://localhost:5173](http://localhost:5173) in your browser. To create
+and preview an optimized production build, run:
 
----
+```bash
+npm run build
+npm run preview
+```
 
-## 💡 Future Enhancements (Optional)
+## Project structure
 
-- Add routing via React Router
-- Integrate backend for order and form handling
-- Add user authentication and profile pages
-- Dynamic categories, images, and search filter
+```text
+├── index.html
+├── src/
+│   ├── App.jsx
+│   ├── Cart.jsx
+│   ├── Contact.jsx
+│   ├── FoodItem.jsx
+│   ├── Menu.jsx
+│   ├── index.jsx
+│   └── styles.css
+├── package.json
+└── README.md
+```
 
----
+## Future enhancements
 
-## 📄 License
+- Add client-side routing with React Router
+- Connect order placement and contact submissions to a backend
+- Add authentication, user profiles, menu categories, and search
 
-This project is licensed under the [MIT License](LICENSE).
+## License
 
----
-
-## 🙌 Acknowledgments
-
-Designed for prototyping and learning purposes. Inspired by the simplicity of food delivery apps like Foodpanda, Uber Eats, and DoorDash.
-
----
-
-> Built with ❤️ using React.
+This project is available under the [MIT License](LICENSE).
